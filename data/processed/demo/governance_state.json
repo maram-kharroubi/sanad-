@@ -1,0 +1,9 @@
+{
+  "tightened_classes": [],
+  "second_look_rate": 0.05,
+  "override_rate_limit": 0.25,
+  "calibration": {
+    "method": "identity",
+    "n": 11
+  }
+}
